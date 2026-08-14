@@ -89,8 +89,8 @@ firestore.rules            # security rules (source of truth for permissions)
 ### 1. Clone and install dependencies
 
 ```bash
-git clone https://github.com/<your-username>/foodflow.git
-cd foodflow
+git clone https://github.com/rustamov77/foodflow-7.git
+cd foodflow-7
 flutter pub get
 ```
 
